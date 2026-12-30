@@ -201,3 +201,16 @@ msgstr "Setmanal dimecres i final de mes"
 msgctxt "view:account.invoice:"
 msgid "Grouping Period"
 msgstr "Agrupació per períodes"
+
+msgctxt ""
+"field:sale.configuration.fill_grouping_invoice_date,fill_grouping_invoice_date:"
+msgid "Fill Grouping Invoice Date"
+msgstr "Emplena la data de la factura agrupada"
+
+msgctxt "model:sale.configuration.fill_grouping_invoice_date,name:"
+msgid "Sale Configuration Fill Grouping Invoice Date"
+msgstr "Configuració de vendes - Emplena la data de la factura agrupada"
+
+msgctxt "model:sale.configuration.fill_grouping_invoice_date,string:"
+msgid "Sale Configuration Fill Grouping Invoice Date"
+msgstr "Configuració de vendes - Emplena la data de la factura agrupada"
